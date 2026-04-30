@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" rx="24" fill="#e9edf5" />
+  <rect x="60" y="120" width="480" height="520" rx="20" fill="#ffffff" stroke="#d1d7e2" stroke-width="4" />
+  <path d="M100 200h400" stroke="#b8c3d3" stroke-width="18" stroke-linecap="round" />
+  <path d="M100 260h300" stroke="#b8c3d3" stroke-width="18" stroke-linecap="round" />
+  <path d="M100 320h270" stroke="#b8c3d3" stroke-width="18" stroke-linecap="round" />
+  <path d="M100 380h350" stroke="#b8c3d3" stroke-width="18" stroke-linecap="round" />
+  <circle cx="200" cy="540" r="35" fill="#d1d7e2" />
+  <path d="M280 530h140" stroke="#b8c3d3" stroke-width="18" stroke-linecap="round" />
+  <text x="300" y="750" font-family="Inter, sans-serif" font-size="40" fill="#7a8494" text-anchor="middle">COVER</text>
+</svg>
